@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "sparbot",
+	"version": "${version}",
+	"name": "SparBot (Private PvP Practice)",
+	"description": "Server-authoritative, clearly labeled PvP sparring opponent for authorized single-player worlds and private servers.",
+	"authors": [
+		"Waldas1981"
+	],
+	"license": "MIT",
+	"icon": "assets/sparbot/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.waldas1981.sparbot.SparBotMod"
+		],
+		"client": [
+			"io.github.waldas1981.sparbot.client.SparBotClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
